@@ -1,0 +1,15 @@
+{
+    "AyuPreferences":  "MoonGram Preferences",
+    "ReduceNetworkActivityDescription_PC":  "When this option is enabled, MoonGram won\u0027t fetch supporter badges, missing music covers or interface translation updates, and won\u0027t show when accounts were registered. {updates} and the {translator} will keep working.",
+    "ResetSettingsConfirmation_PC":  "Are you sure you want to reset **all** MoonGram preferences to their defaults?",
+    "ExportDataTitle":  "Export MoonGram Database?",
+    "ImportDataTitle":  "Import MoonGram Database?",
+    "IconAlternative":  "MoonGram Alt",
+    "AyuAttachments":  "MoonGram Attachments Folder",
+    "AyuDatabase":  "MoonGram Messages Database",
+    "PluginsNotAvailable_PC":  "Plugins are not supported by MoonGram Desktop yet.",
+    "IntroAbout":  "Welcome to the MoonGram Desktop.\nMake Telegram your own.",
+    "UpdateAyuGram":  "Update MoonGram",
+    "RegisterURLScheme":  "Associate links with MoonGram",
+    "CustomizationOtherSectionsInfo":  "More MoonGram features can be found in the sections above."
+}
